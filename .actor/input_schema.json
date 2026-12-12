@@ -1,0 +1,71 @@
+{
+  "title": "B2B Website Contact, Email & Social Enricher",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "urls": {
+      "title": "Website URLs or Domains",
+      "type": "array",
+      "description": "List of company websites or domains to enrich (e.g. https://apify.com or stripe.com).",
+      "editor": "stringList",
+      "prefill": [
+        "https://apify.com",
+        "https://stripe.com"
+      ]
+    },
+    "maxPagesPerSite": {
+      "title": "Max Pages per Website",
+      "type": "integer",
+      "description": "Maximum pages to inspect per website (homepage + prioritized contact/about pages).",
+      "default": 5,
+      "minimum": 1,
+      "maximum": 20
+    },
+    "includeSocialLinks": {
+      "title": "Extract Social Media Links",
+      "type": "boolean",
+      "description": "Extract LinkedIn, X/Twitter, Instagram, Facebook, YouTube, TikTok, and GitHub profile URLs.",
+      "default": true
+    },
+    "includePhones": {
+      "title": "Extract Phone Numbers",
+      "type": "boolean",
+      "description": "Extract phone numbers from tel: links and page text.",
+      "default": true
+    },
+    "includeTechSignals": {
+      "title": "Detect Tech Stack Signals",
+      "type": "boolean",
+      "description": "Detect common platforms and tools (Shopify, WordPress, HubSpot, Intercom, GTM, etc.).",
+      "default": true
+    },
+    "maxConcurrency": {
+      "title": "Max Concurrent Websites",
+      "type": "integer",
+      "description": "Number of websites to process in parallel.",
+      "default": 5,
+      "minimum": 1,
+      "maximum": 20
+    },
+    "requestTimeoutSec": {
+      "title": "Request Timeout (seconds)",
+      "type": "integer",
+      "description": "HTTP request timeout per page.",
+      "default": 15,
+      "minimum": 5,
+      "maximum": 60
+    },
+    "proxyConfiguration": {
+      "title": "Proxy Configuration",
+      "type": "object",
+      "description": "Optional Apify Proxy settings for websites with strict bot protection.",
+      "editor": "proxy",
+      "default": {
+        "useApifyProxy": false
+      }
+    }
+  },
+  "required": [
+    "urls"
+  ]
+}

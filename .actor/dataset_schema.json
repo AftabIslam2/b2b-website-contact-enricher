@@ -1,0 +1,37 @@
+{
+  "actorSpecification": 1,
+  "views": {
+    "overview": {
+      "title": "Overview",
+      "transformation": {
+        "fields": [
+          "domain",
+          "status",
+          "companyTitle",
+          "primaryEmail",
+          "emailsCount",
+          "primaryPhone",
+          "linkedinUrl",
+          "techSignals",
+          "pagesScanned",
+          "finalUrl"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "domain": { "label": "Domain", "format": "text" },
+          "status": { "label": "Status", "format": "text" },
+          "companyTitle": { "label": "Company Title", "format": "text" },
+          "primaryEmail": { "label": "Primary Email", "format": "text" },
+          "emailsCount": { "label": "Emails Found", "format": "number" },
+          "primaryPhone": { "label": "Primary Phone", "format": "text" },
+          "linkedinUrl": { "label": "LinkedIn", "format": "link" },
+          "techSignals": { "label": "Tech Stack", "format": "array" },
+          "pagesScanned": { "label": "Pages Scanned", "format": "number" },
+          "finalUrl": { "label": "Website URL", "format": "link" }
+        }
+      }
+    }
+  }
+}

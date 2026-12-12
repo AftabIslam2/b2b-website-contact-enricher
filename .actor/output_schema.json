@@ -1,0 +1,13 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "B2B Website Contact Enricher Output",
+  "type": "object",
+  "properties": {
+    "results": {
+      "type": "string",
+      "title": "Enriched Website Contacts",
+      "description": "Dataset containing emails, phone numbers, social media URLs, metadata, and tech stack signals per website.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}

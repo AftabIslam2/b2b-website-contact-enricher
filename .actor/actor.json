@@ -1,0 +1,16 @@
+{
+  "actorSpecification": 1,
+  "name": "b2b-website-contact-enricher",
+  "title": "B2B Website Contact, Email & Social Enricher",
+  "description": "Extract verified-format emails, phone numbers, LinkedIn & social links, company metadata, and tech stack signals from any list of business websites.",
+  "version": "1.0.0",
+  "buildTag": "latest",
+  "minMemoryMbytes": 256,
+  "maxMemoryMbytes": 1024,
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "dockerfile": "../Dockerfile"
+}
